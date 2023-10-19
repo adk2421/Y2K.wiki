@@ -1,3 +1,3 @@
-# Welcome to the Y2K wiki!
+# 설정
 
 ### [Git 연동하기](https://www.notion.so/Git-ea17183f89534609854f40bd381c5189?pvs=4)
